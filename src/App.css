@@ -1,0 +1,173 @@
+/* Full container 
+.container {
+  width: 90%;
+  margin: 20px auto;
+  background: linear-gradient(135deg, hsl(134, 76%, 66%), hsl(318, 37%, 46%));
+  border-radius: 15px;
+  padding: 15px;
+  color: #ac2828;
+}
+
+/* Header 
+.header {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Layout 
+.layout {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+/* Sidebar 
+.sidebar {
+  width: 200px;
+  background: #ffb703;
+  color: black;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 8px 0;
+  font-weight: bold;
+}
+
+/* Form 
+.form {
+  flex: 1;
+  background:orchid;
+  padding: 10px;
+  border-radius: 10px;
+  color: black;
+}
+
+.form input {
+  width: 50%;
+  padding: 8px;
+  margin-bottom: 10px;
+  background-color: #ffb703;
+}
+
+.form button {
+  background: #016da3;
+  color: rgb(213, 76, 76);
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* Footer 
+.footer {
+  background: rgba(0, 0, 0, 0.3);
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+}
+.game {
+  font-family: Arial;
+  background: #f2f2f2;
+  text-align: center;
+  padding: 30px;
+}*/
+/*
+.boxes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.box {
+  width: 80px;
+  height: 80px;
+  background: #555;
+  color: white;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.win {
+  background: green;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 180px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}*/
+.todo-page {
+  width: 350px;
+  margin: 40px auto;
+  padding: 20px;
+  background: hsl(268, 87%, 41%);
+  background-color: blue;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial;
+}
+
+.todo-form {
+  display: flex;
+  gap: 5px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 8px;
+  background-color: aqua;
+}
+
+.todo-form button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.todo-list li {
+  background: hsl(60, 4%, 27%);
+  color:#ff6200;
+  padding: 8px;
+  margin: 6px 0;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 6px;
+}
+
+.todo-list button {
+  margin-left: 5px;
+}
+
+
